@@ -1,0 +1,14 @@
+
+Rock beats scissor
+paper beats rocks
+scissor beats paper
+
+user -> Take input from user.
+    done    
+Computer -> Random choices.
+    done
+if tie -> Diplay tie
+if player -> give him points of +10
+else -> player loses if it has any else 0
+player can play upto 5 rounds.
+winning -> when player score is more than Computer score then the winner will show.
