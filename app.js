@@ -18,6 +18,7 @@ const compShowImg = document.querySelector("#computer-choice");
 
 const playerScore = document.querySelector(".player p");
 const computerScore = document.querySelector(".computer p");
+const rounds = document.querySelector(".chances p");
 
 buttons.forEach((button) => {
 	button.addEventListener("click", () => {
@@ -41,7 +42,7 @@ function getComputerChoice() {
 
 let round = 1;
 function playRound(humanChoice, computerChoice) {
-	round += 1;
+	
 	if (round >= 5) return;
 	if (humanChoice === computerChoice) {
 		tie = true;
@@ -61,9 +62,10 @@ function playRound(humanChoice, computerChoice) {
 			playerWon = true;
 		} else computerPoints += 10;
 	}
-
+	round += 1;
 	playerScore.textContent = `Player : ${playerPoints}`;
 	computerScore.textContent = `Computer : ${computerPoints}`;
+	rounds.textContent = `Round : ${round}`;
 
 	if (playerWon === true) console.log("Player won this round!!");
 	else if (playerWon === false && tie === false)
@@ -72,3 +74,8 @@ function playRound(humanChoice, computerChoice) {
 	playerWon = false;
 }
 
+const restartBtn = document.querySelector(".restart button");
+
+restartBtn.addEventListener('click', (event) => {
+	window.location.reload();
+});

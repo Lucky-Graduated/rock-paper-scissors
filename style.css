@@ -19,6 +19,12 @@ h1 {
     margin: 20px 0px;
 }
 
+.chances p {
+    margin: 0px 60px;
+    font-width: bold;
+    font-size: 1.5rem;
+}
+
 .logo-container {
     height: 200px;
     width: auto;
@@ -97,4 +103,18 @@ h1 {
     height: 100px;
     width: auto;
     margin-top: 10px;
+}
+
+.restart button{
+    height: 50px;
+    width: 60px;
+    background-color: #e0aaff;
+    border: none;
+    border-radius: 30px;
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.restart button:hover {
+    color: #c77dff;
+  background-color: #6c0928; /* New background color */
 }
