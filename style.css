@@ -1,0 +1,100 @@
+* {
+    background-color: #0077b6;
+    color: #03045e;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.chances {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0px;
+}
+
+.logo-container {
+    height: 200px;
+    width: auto;
+    margin: 40px 0px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+#choice-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 100px;
+    border: 10px solid black;
+    height: 200px;
+    width: 800px;
+    margin: 0 auto;
+    
+}
+
+#choice-container .rocks {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#choice-container .paper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#choice-container .scissors {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#choice-container button {
+    height: 50px;
+    width: 60px;
+    background-color: #e0aaff;
+    border: none;
+    border-radius: 30px;
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+#choice-container button:hover {
+    color: #c77dff;
+  background-color: #3c096c; /* New background color */
+}
+
+#choice-container img {
+    height: 100px;
+    width: auto;
+    margin: 20px auto;
+}
+
+.competitors {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 40px 0px;
+}
+
+.competitors p {
+    font-weight: 1000;
+    font-size: 1.5rem;
+}
+
+#player-choice,
+#computer-choice {
+    height: 100px;
+    width: auto;
+    margin-top: 10px;
+}
