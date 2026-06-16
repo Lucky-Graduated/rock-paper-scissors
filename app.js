@@ -18,23 +18,23 @@ function playRound(humanChoice, computerChoice) {
   let playerWon = false;
   let tie = false;
   if (humanChoice === computerChoice) {
-    console.log("Tie Round");
-    tie = true;
+	console.log("Tie Round");
+	tie = true;
   } else {
-    if (humanChoice === value[0] && computerChoice === value[2]) {
-      playerPoints += 10;
-      playerWon = true;
-    } else if (humanChoice === value[0] && computerChoice === value[1])
-      computerPoints += 10;
-    else if (humanChoice === value[1] && computerChoice === value[2])
-      computerPoints += 10;
-    else if (humanChoice === value[1] && computerChoice === value[0]) {
-      playerPoints += 10;
-      playerWon = true;
-    } else if (humanChoice === value[2] && computerChoice === value[1]) {
-      playerPoints += 10;
-      playerWon = true;
-    } else computerPoints += 10;
+	if (humanChoice === value[0] && computerChoice === value[2]) {
+	  playerPoints += 10;
+	  playerWon = true;
+	} else if (humanChoice === value[0] && computerChoice === value[1])
+	  computerPoints += 10;
+	else if (humanChoice === value[1] && computerChoice === value[2])
+	  computerPoints += 10;
+	else if (humanChoice === value[1] && computerChoice === value[0]) {
+	  playerPoints += 10;
+	  playerWon = true;
+	} else if (humanChoice === value[2] && computerChoice === value[1]) {
+	  playerPoints += 10;
+	  playerWon = true;
+	} else computerPoints += 10;
   }
 
   if (playerWon === true) console.log("Player won this round!!");
@@ -45,7 +45,7 @@ function playRound(humanChoice, computerChoice) {
 
 
 for(let i=0; i<5; i++) {
-    const computerSelection = getComputerChoice();
-    const humanSelection = getHumanChoice();
-    playRound(humanSelection, computerSelection);
+	const computerSelection = getComputerChoice();
+	const humanSelection = getHumanChoice();
+	playRound(humanSelection, computerSelection);
 }
